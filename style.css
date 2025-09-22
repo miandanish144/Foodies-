@@ -1,0 +1,245 @@
+html{
+    scroll-behavior: smooth;
+}
+.main-btn{
+    
+    outline: none;
+  background:red;
+    color: white;
+    border: none;
+    transition:.1s ease;
+    display: inline-block;
+    line-height: 37px;
+    
+    
+}
+.main-btn:hover{
+    
+    background:transparent;
+    color:red;
+    border: 1px black solid;
+}
+.navbar-css{
+    width: 100%;
+    position: fixed;
+    left: 0;
+    z-index: 1000;
+    transition: all 0.3s ease-out;
+}
+.navbar-toggler:focus{
+    outline:unset;
+    border: unset;
+    box-shadow:none;
+    
+}
+.nav-item{
+    padding:7px 10px;
+}
+.nav-link{
+    font-weight: 600;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    font-size: 20px;
+}
+.top-banner{
+    width: 100%;
+    background: url('bg-1.jpg') no-repeat center;
+    padding: 16rem 7rem;
+    background-size: cover;
+}
+h1{
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+p{
+    margin-bottom: 10px;
+}
+#counter{
+    background:darkred;
+    padding:40px 0;
+}
+#counter p{
+    color: white;
+    text-transform: uppercase;
+}
+.scroll-on{
+    position: fixed;
+    width: 100%;
+    background: white;
+    top: 0;
+    left: 0;
+    box-shadow:0 10px 5px 0 rgba(0,0,0,0.5);
+    transition:all 0.15s ease-in-out;
+}
+.counter{
+    color: white;
+    font-weight:900 ;
+}
+.card img{
+   
+}
+.wrapper{
+    padding-top: 100px;
+}
+.food-type{
+    margin:80px auto;
+}
+.food-type ul li{
+    margin-left:30px;
+    line-height:30px;
+    position: relative;
+}
+.food-type ul li:before{
+    
+  font-family: 'Font Awesome 5 Free';
+  content: "\f00c";
+    left: -20px;
+    position: absolute;
+    color: red;
+    vertical-align: middle;
+    display: inline-block;
+    padding-right: 3px;
+    font-weight: 700;
+}
+.story-sec{
+    background: url('bg-2.jpg') no-repeat;
+     background-size: cover;
+    wwidth: 100%;
+    min-height: 28rem;
+    height: auto;
+    padding-top: 100px;
+    padding-bottom: 25px;
+}
+#explore-food{
+    margin-top:50px;
+}
+#explore-food h3{
+    font-size: 20px;
+    margin:5px 5px;
+    font-weight: 600;
+}
+#explore-food p{
+    font-size: 18px;
+    margin:5px 5px;
+}
+#explore-food span{
+    font-size: 25px;
+    margin:10px 10px;
+    color: green;
+}
+#explore-food del{
+      color: gray;
+      padding-left:10px ;
+}
+#explore-food button{
+    margin-top:10px;
+    margin-bottom: 20px;
+}
+#testimonial{
+    background: darkred;
+    margin-top:50px;
+    padding-bottom: 50px;
+}
+#testimonial .carousel-item{
+  margin-top:3rem ;
+  padding: 10rem 3.125rem;
+  background: white;
+  border-radius: 0.9375rem;
+  text-align: center;
+  
+}
+#testimonial .carousel-item img{
+    max-width: 5rem;
+    border-radius: 50%;
+    padding: 0.3125rem;
+    
+}
+#testimonial .carousel-item .carousel-caption p{
+    padding: 0 11% ;
+    color: black;
+    line-height: 30px;
+}
+#testimonial .carousel-item .carousel-caption h5{
+    padding: 0 11% 0.625rem;
+    color: red;
+    font-weight: 600;
+   
+}
+#testimonial .carousel-indicators{
+   bottom: -55px;
+}
+#testimonial .carousel-indicators button{
+    width: 15px;
+    height: 15px;
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    background:;
+ 
+}
+#faqs h3{
+    font-size:20px;
+    text-transform: capitalize;
+}
+#faqs span{
+   color: red;
+   margin-right: 2px;
+}
+#faqs p{
+   line-height: 30px;
+   text-align: justify;  
+}      
+.book-food{
+    width: 100%;
+    background: url('bg-3.jpg') no-repeat center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 4.375rem 0;
+    background-position:0 71.9125px;
+}
+.for-width{
+    width: 55%;
+    margin: 0 auto;
+}
+.for-width .form-control{
+    width: 100%;
+    background: transparent;
+    font-weight: 400;
+    font-size: 20px;
+    outline: none;
+}
+#footer{
+    background: darkred;
+}
+.footer-link{
+    font-size: 22px;
+    color: white;
+    padding: 0 20px;
+    text-decoration: none;
+}
+.footer-link:hover{
+    font-size: 25px;
+    color: white;
+    font-weight: bold;
+}
+.footer-social a i{
+    color: white;
+    font-size:25px;
+    padding: 0 30px;
+}
+.footer-social a i:hover{
+    font-size: 28px;
+    color: white;
+    font-weight: bold;
+}
+
+@media(max-width:550px){
+    .for-width{
+    width: 100%;
+    margin: 0 auto;
+}
+   .for-width .main-btn{
+        width: 100%;
+        margin-top: 10px;
+    }
+}
